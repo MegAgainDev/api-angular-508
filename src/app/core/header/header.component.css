@@ -1,0 +1,6 @@
+
+.global-message { padding: 10px; font-weight: 600; }
+.maintenance { background:#fff3cd; color:#664d03; }
+.alert { background:#f8d7da; color:#842029; }
+.notice { background:#e7f3fe; color:#084298; }
+.visually-hidden { position:absolute; left:-10000px; }

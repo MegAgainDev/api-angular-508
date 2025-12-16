@@ -1,0 +1,21 @@
+
+[
+  {
+    "type": "maintenance",
+    "message": "Scheduled maintenance will occur December 24 from 1:00 AM to 3:00 AM.",
+    "startDate": "2025-12-19",
+    "endDate": "2025-12-26"
+  },
+  {
+    "type": "alert",
+    "message": "System outage affecting checkout functionality.",
+    "startDate": "2025-12-21",
+    "endDate": "2025-12-22"
+  },
+  {
+    "type": "notice",
+    "message": "Holiday shipping delays may apply.",
+    "startDate": "2025-12-20",
+    "endDate": "2025-12-31"
+  }
+]
