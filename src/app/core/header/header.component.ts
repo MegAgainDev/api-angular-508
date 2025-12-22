@@ -1,6 +1,6 @@
 
 import { Component, OnInit } from '@angular/core';
-import { GlobalMessageService, GlobalMessage } from '../global-message.service';
+import { GlobalMessageService } from '../global-message.service';
 
 @Component({
   selector: 'app-header',
@@ -8,9 +8,9 @@ import { GlobalMessageService, GlobalMessage } from '../global-message.service';
   styleUrls: ['./header.component.css']
 })
 export class HeaderComponent implements OnInit {
-  messages: GlobalMessage[] = [];
-  constructor(private service: GlobalMessageService) {}
+  messages: any[] = [];
+  constructor(private svc: GlobalMessageService) {}
   ngOnInit() {
-    this.service.getActiveMessages().subscribe(m => this.messages = m);
+    this.svc.getActiveMessages().subscribe(m => this.messages = m);
   }
 }

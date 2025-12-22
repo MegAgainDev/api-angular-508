@@ -1,0 +1,21 @@
+
+{
+  "version": 1,
+  "projects": {
+    "shopping-portal-508": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "options": {
+            "outputPath": "dist",
+            "index": "src/index.html",
+            "main": "src/main.ts",
+            "assets": ["src/assets"]
+          }
+        }
+      }
+    }
+  }
+}

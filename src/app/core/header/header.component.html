@@ -1,16 +1,6 @@
 
 <header>
-  <section *ngFor="let msg of messages"
-    class="global-message"
-    [ngClass]="msg.type"
-    role="region"
-    [attr.aria-label]="msg.type + ' message'"
-    aria-live="polite">
-    <strong class="visually-hidden">{{ msg.type | titlecase }}:</strong>
-    {{ msg.message }}
+  <section *ngFor="let m of messages" role="region" aria-live="polite">
+    {{ m.message }}
   </section>
-
-  <nav aria-label="Main navigation">
-    <span>Shopping Portal</span>
-  </nav>
 </header>
